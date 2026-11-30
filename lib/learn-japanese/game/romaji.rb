@@ -24,9 +24,9 @@ module Game
     private
 
     def guess_romaji(data)
-      hiragana = data["hiragana"]
-      spanish = data["spanish"]
-      sounds = data["sounds"]
+      hiragana = data[:hiragana]
+      spanish = data[:spanish]
+      sounds = data[:sounds]
       progress = "[ #{@score}/#{@max_score} ]"
 
       print "#{progress.white} Write Romaji for #{hiragana.light_yellow}: "
