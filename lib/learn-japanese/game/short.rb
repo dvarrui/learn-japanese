@@ -10,7 +10,7 @@ module Game
     end
 
     def run
-      keys = @hiragana.data.keys
+      keys = @hiragana.chars.keys
       while @score < @max_score
         keys.shuffle!
         guess_japanise_symbol(keys[0])
@@ -20,7 +20,7 @@ module Game
     private
 
     def guess_japanise_symbol(key)
-      japanise = @hiragana.data[key]
+      japanise = @hiragana.chars[key]
       progress = "[ #{@score}/#{@max_score} ]"
       print "#{progress.white} #{japanise.light_yellow} ? "
 
