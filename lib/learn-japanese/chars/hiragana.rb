@@ -5,7 +5,7 @@ require_relative "../show"
 module Chars
   class Hiragana
     # Silabario japonés
-    attr_reader :chars, :miskakes
+    attr_reader :chars, :mistakes
 
     def initialize
       filename = File.join(File.dirname(__FILE__), "hiragana", "chars.yaml")
@@ -38,8 +38,6 @@ module Chars
 
     def show
       Show.table(@chars)
-
-      show_mistakes
     end
 
     def show_mistakes

@@ -21,7 +21,9 @@ module Game
     def guess_japanise_symbol(keys)
       keys.shuffle!
       good = keys[0].clone
-      options = [keys[0], keys[1], keys[2], keys[3]].shuffle
+      mistakes = @hiragana.mistakes[good].split(",").shuffle
+      options = ([good] + mistakes + keys).uniq[0,4]
+      options.shuffle!
 
       japanises = options.map { @hiragana.chars[_1] }
       progress = "[ #{@score}/#{@max_score} ]"
