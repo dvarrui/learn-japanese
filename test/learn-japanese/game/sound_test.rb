@@ -8,13 +8,15 @@ class SoundGameTest < Test::Unit::TestCase
     game = Game::Sound.new
 
     values = [
-      [%w[a], "あ"],
-      [%w[a i], "あい"],
-      [%w[a ka], "あか"]
+      [%w[a], "a", "あ", "?"],
+      [%w[a i], "ai", "あい", "amor"],
+      [%w[a ka], "aka", "あか", "rojo"]
     ]
-    values.each do |data|
-      hiragana = game.to_hiragana(data[0])[:hiragana]
-      assert_equal data[1], hiragana
+    values.each do |value|
+      data = game.to_hiragana(value[0])
+      assert_equal value[1], data[:sounds]
+      assert_equal value[2], data[:hiragana]
+      assert_equal value[3], data[:spanish]
     end
   end
 end
