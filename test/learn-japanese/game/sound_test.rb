@@ -4,11 +4,12 @@ require "test/unit"
 require_relative "../../../lib/learn-japanese/game/sound"
 
 class SoundGameTest < Test::Unit::TestCase
-  def test_new
+  def test_sounds_to_hiragana
     game = Game::Sound.new
-    sounds = %w[a]
-    hiragana = game.to_hiragana(sounds)[:hiragana]
 
-    assert_equal "あ", hiragana
+    data = [%w[a], "あ"]
+    hiragana = game.to_hiragana(data[0])[:hiragana]
+
+    assert_equal data[1], hiragana
   end
 end
