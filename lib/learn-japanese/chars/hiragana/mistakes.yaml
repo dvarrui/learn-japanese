@@ -48,7 +48,7 @@ ha: pa,ba.na,ho # は
 hi: bi,pi # ひ
 fu: pu,bu # ふ
 he: pe,be,ku # へ
-ho: ma,mo,ho,bo #ほ
+ho: ma,mi,mo,bo #ほ
 hya: pya,bya,hyu,hyo # ひゃ
 hyu: pyu,byu,hya,hyo # ひゅ
 hyo: pyo,byo,hya,hyu # ひょ
@@ -96,7 +96,7 @@ ba: pa,na.ha,ho # ば
 bi: pi,hi # び
 bu: pu,fu # ぶ
 be: pe,he,ku # べ
-bo: ma # ぼ
+bo: ma,mi,mo,ho # ぼ
 bya: pya,byu,byo # びゃ
 byu: pyu,bya,byo # びゅ
 byo: pyo,bya,byu # びょ
