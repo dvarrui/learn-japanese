@@ -1,98 +1,96 @@
 ---
-a: o # あ
-i: ko # い
-u: e # う
-e: u # え
-o: a # お
-ka: sa,ta,ha,ga # か
-ki: sa,chi,ra,za,gi # き
-ku: shi,he,gu # く
-ke: se,ge # け
+a: o,sa,chi # あ
+i: ko,ni,go # い
+u: e,tsu,dzu # う
+e: u,n # え
+o: a,za,ga # お
+ka: ga # か
+ki: sa,chi,ra,za,gi,dji # き
+ku: he,gu # く
+ke: se,ge,ze # け
 ko: i,ni,go # こ
 kya: kyu,kyo,cha # きゃ
 kyu: kya,kyo,chu # きゅ
 kyo: kya,kyu,cho # きょ
 sa: ki,chi,ra,za #さ
-shi: ku # し
-su: mu # す
-se: ke,ge # せ
-so: ru,ro # そ
-sha: shu,sho # しゃ
-shu: sha,sho # しゅ
-sho: sha,shu #しょ
+shi: ji,ku # し
+su: zu,mu # す
+se: ke,ge,ze # せ
+so: ru,ro,zo # そ
+sha: shu,sho,ja # しゃ
+shu: sha,sho,ju # しゅ
+sho: sha,shu,jo #しょ
 ta: da # た
 chi: ki,sa,ra,za,gi # ち
-tsu: u # つ
+tsu: u,e,dzu # つ
 te: de,to # て
 to: de,te # と
-cha: chu,cho,kya # ちゃ
-chu: cha,cho,kyu # ちゅ
-cho: cha,chu,kyo # ちょ
+cha: chu,cho,kya,gya,dya # ちゃ
+chu: cha,cho,kyu,guy,dyu # ちゅ
+cho: cha,chu,kyo,gyo,dyo # ちょ
 na: ta # な
 ni: i,ko,go # に
 nu: ne,no,me # ぬ
 ne: nu,no,me # ね
-'no': nu,ne.me # の
+'no': nu,ne,me # の
 nya: nyu,nyo #にゃ
 nyu: nya,nyo # にゅ
 nyo: nya,nyu # にょ
 ma: mi,mo,ho,bo # ま
 mi: ma,mo,ho,bo # み
-mu: su # む
+mu: su,zu # む
 me: nu,ne,no # め
 mo: ma,mi,ho,bo # も
 mya: myu,myo # みゃ
 myu: mya,myo # みゅ
 myo: mya,myu #みょ
-ha: pa,ba.na,ho # は
+ha: pa,ba,na,ho # は
 hi: bi,pi # ひ
 fu: pu,bu # ふ
-he: pe,be,ku # へ
+he: pe,be # へ
 ho: ma,mi,mo,bo #ほ
 hya: pya,bya,hyu,hyo # ひゃ
 hyu: pyu,byu,hya,hyo # ひゅ
 hyo: pyo,byo,hya,hyu # ひょ
-ya: や
-yu: ゆ # (U+3086)
-yo: よ # (U+3088)
+ya: yu,yo # や
+yu: ya,yo # ゆ
+yo: ya,yu # よ
 ra: ki,sa,chi,za # ら
-ri: 'no' # り
-ru: so,ro # る
-re: れ # (U+308C)
-ro: so,ru # ろ
+ri: no,wa # り
+ru: so,ro,zo # る
+re: ne # れ
+ro: so,ru,zo # ろ
 rya: ryu,ryo # りゃ
 ryu: rya,ryo # りゅ
 ryo: rya,ryu # りょ
-wa: わ # U+308F
-wo: を # U+3092
+wa: ri # わ
+wo: ta,ga # を
 n: e # ん
-ga: ka,sa,ta,ha #が
+ga: ka #が
 gi: ki,sa,chi,ra # ぎ
 gu: ku # ぐ
-ge: se,ke # げ
+ge: se,ke,ze # げ
 go: i,ko,ni # ご
-gya: kya,cha,gyu,gyo # ぎゃ
-gyu: kyu,chu,gya,gyo # ぎゅ
-gyo: kyo,cho,gya,gyu # ぎょ
+gya: kya,cha,gyu,gyo,dja # ぎゃ
+gyu: kyu,chu,gya,gyo,dju # ぎゅ
+gyo: kyo,cho,gya,gyu,djo # ぎょ
 za: ki,sa,chi,ra # ざ
-ji: shi # じ
-zu: ず
-ze: ぜ
-zo: ぞ
-ja: じゃ
-ju: じゅ
-jo: じょ
+ji: shi,ku # じ
+zu: su,mu # ず
+ze: se,ke,ge # ぜ
+zo: so,ro,ru # ぞ
+ja: ju,jo,sha # じゃ
+ju: ja,jo,shu # じゅ
+jo: ja,ju,sho # じょ
 da: ta # だ
-dji: # ぢ
-- ki
-dzu: # づ
-- tsu
-de: te,to # で
-do: ど
-dja: ぢゃ
-dju: ぢゅ
-djo: ぢょ
-ba: pa,na.ha,ho # ば
+dji: ki,sa,chi,ra,za,gi # ぢ
+dzu: u,tsu # づ
+de: te,to,do # で
+do: de,te,to # ど
+dja: dju,djo,gya,cha # ぢゃ
+dju: dja,djo,gyu,chu # ぢゅ
+djo: dja,dju,gyo,cho # ぢょ
+ba: pa,na,ha,ho # ば
 bi: pi,hi # び
 bu: pu,fu # ぶ
 be: pe,he,ku # べ
@@ -100,7 +98,7 @@ bo: ma,mi,mo,ho # ぼ
 bya: pya,byu,byo # びゃ
 byu: pyu,bya,byo # びゅ
 byo: pyo,bya,byu # びょ
-pa: ba,na.ha,ho # ぱ
+pa: ba,na,ha,ho # ぱ
 pi: bi,hi # ぴ
 pu: bu,fu # ぷ
 pe: be,he,ku # ぺ

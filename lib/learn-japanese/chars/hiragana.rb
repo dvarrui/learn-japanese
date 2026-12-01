@@ -38,6 +38,16 @@ module Chars
 
     def show
       Show.table(@chars)
+
+      show_mistakes
+    end
+
+    def show_mistakes
+      @mistakes.each_pair do |key, value|
+        print "#{key} #{@chars[key]} ".rjust(10)
+        value.split(",").each { |v| print "| #{v} #{@chars[v]} " }
+        puts ""
+      end
     end
   end
 end
