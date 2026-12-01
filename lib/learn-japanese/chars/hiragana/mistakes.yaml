@@ -1,148 +1,110 @@
 ---
-a: #あ
-- a
-i: #い
-- ko
-u: # う
-- e
-e: #え
--u
-o: # お
-- a
-ka: # か
-- sa
-- ta
-- ha
-- ga
-ki: # き
-- sa
-- chi
-ku: # く
-- shi
-ke: け #"\u{3051}"
-ko: # こ
-- i
-- ni
-kya: きゃ #
-kyu: きゅ #
-kyo: きょ #
-sa: #さ
-- ki
-shi: # し
-- ku
-su: す #"\u{3059}"
-se: せ #"\u{305B}"
-so: そ #"\u{305D}"
-sha: しゃ
-shu: しゅ
-sho: しょ
-ta: た #"\u{305F}"
-chi: ち #"\u{3061}"
-tsu: つ #"\u{3064}"
-te: て #"\u{3066}"
-to: と #"\u{3068}"
-cha: ちゃ
-chu: ちゅ
-cho: ちょ
-na: な #"\u{306A}"
-ni: # に
-- ko
-nu: # ぬ
-- ne
-- 'no'
-- me
-ne: # ね
-- nu
-'no': の #"\u{306E}"
-- me
-nya: にゃ
-nyu: にゅ
-nyo: にょ
-ha: は #"\u{306F}"
-hi: ひ #"\u{3072}"
-fu: ふ #"\u{3075}"
-he: # へ
-- ku
-ho: ほ #"\u{307B}"
-hya: ひゃ
-hyu: ひゅ
-hyo: ひょ
-ma: # ま
-- ho
-- mo
-- bo
-mi: み # (U+307F)
-mu: む # (U+3080)
-me: # め
-- nu
-- ne
-mo: # も
-- mi
-mya: みゃ
-myu: みゅ
-myo: みょ
-ya: や # (U+3084)
+a: o # あ
+i: ko # い
+u: e # う
+e: u # え
+o: a # お
+ka: sa,ta,ha,ga # か
+ki: sa,chi,ra,za,gi # き
+ku: shi,he,gu # く
+ke: se,ge # け
+ko: i,ni,go # こ
+kya: kyu,kyo,cha # きゃ
+kyu: kya,kyo,chu # きゅ
+kyo: kya,kyu,cho # きょ
+sa: ki,chi,ra,za #さ
+shi: ku # し
+su: mu # す
+se: ke,ge # せ
+so: ru,ro # そ
+sha: shu,sho # しゃ
+shu: sha,sho # しゅ
+sho: sha,shu #しょ
+ta: da # た
+chi: ki,sa,ra,za,gi # ち
+tsu: u # つ
+te: de,to # て
+to: de,te # と
+cha: chu,cho,kya # ちゃ
+chu: cha,cho,kyu # ちゅ
+cho: cha,chu,kyo # ちょ
+na: ta # な
+ni: i,ko,go # に
+nu: ne,no,me # ぬ
+ne: nu,no,me # ね
+'no': nu,ne.me # の
+nya: nyu,nyo #にゃ
+nyu: nya,nyo # にゅ
+nyo: nya,nyu # にょ
+ma: mi,mo,ho,bo # ま
+mi: ma,mo,ho,bo # み
+mu: su # む
+me: nu,ne,no # め
+mo: ma,mi,ho,bo # も
+mya: myu,myo # みゃ
+myu: mya,myo # みゅ
+myo: mya,myu #みょ
+ha: pa,ba.na,ho # は
+hi: bi,pi # ひ
+fu: pu,bu # ふ
+he: pe,be,ku # へ
+ho: ma,mo,ho,bo #ほ
+hya: pya,bya,hyu,hyo # ひゃ
+hyu: pyu,byu,hya,hyo # ひゅ
+hyo: pyo,byo,hya,hyu # ひょ
+ya: や
 yu: ゆ # (U+3086)
 yo: よ # (U+3088)
-ra: ら # (U+3089)
-ri: り # (U+308A)
-ru: る # (U+308B)
+ra: ki,sa,chi,za # ら
+ri: 'no' # り
+ru: so,ro # る
 re: れ # (U+308C)
-ro: ろ # (U+308D)
-rya: りゃ
-ryu: りゅ
-ryo: りょ
+ro: so,ru # ろ
+rya: ryu,ryo # りゃ
+ryu: rya,ryo # りゅ
+ryo: rya,ryu # りょ
 wa: わ # U+308F
 wo: を # U+3092
-n: ん # U+3093
-gya: ぎゃ
-ga: が # 304C
-gi: ぎ
-gu: ぐ
-ge: # げ
-- se
-- ke
-go: ご
-gya: ぎゃ
-gyu: ぎゅ
-gyo: ぎょ
-za: ざ
-ji: # じ
-- shi
+n: e # ん
+ga: ka,sa,ta,ha #が
+gi: ki,sa,chi,ra # ぎ
+gu: ku # ぐ
+ge: se,ke # げ
+go: i,ko,ni # ご
+gya: kya,cha,gyu,gyo # ぎゃ
+gyu: kyu,chu,gya,gyo # ぎゅ
+gyo: kyo,cho,gya,gyu # ぎょ
+za: ki,sa,chi,ra # ざ
+ji: shi # じ
 zu: ず
 ze: ぜ
 zo: ぞ
 ja: じゃ
 ju: じゅ
 jo: じょ
-da: # だ
-- ta
+da: ta # だ
 dji: # ぢ
 - ki
 dzu: # づ
 - tsu
-de: で
+de: te,to # で
 do: ど
 dja: ぢゃ
 dju: ぢゅ
 djo: ぢょ
-ba: ば
-bi: び
-bu: ぶ
-be: べ
-bo: # ぼ
-- ma
-bya: びゃ
-byu: びゅ
-byo: びょ
-pa: # ぱ
-- ba
-pi: # ぴ
-- bi
-pu: ぷ
-pe: # ぺ
-- he
-po: ぽ
-pya: ぴゃ
-pyu: ぴゅ
-pyo: ぴょ
+ba: pa,na.ha,ho # ば
+bi: pi,hi # び
+bu: pu,fu # ぶ
+be: pe,he,ku # べ
+bo: ma # ぼ
+bya: pya,byu,byo # びゃ
+byu: pyu,bya,byo # びゅ
+byo: pyo,bya,byu # びょ
+pa: ba,na.ha,ho # ぱ
+pi: bi,hi # ぴ
+pu: bu,fu # ぷ
+pe: be,he,ku # ぺ
+po: ma,mi,mo,ho,bo # ぽ
+pya: bya,pyu,pyo # ぴゃ
+pyu: byu,pya,pyo # ぴゅ
+pyo: byo,pya,pyu # ぴょ
