@@ -20,7 +20,7 @@ module Game
     private
 
     def guess_japanise_symbol(key)
-      japanise = @hiragana.chars[key]
+      japanise = @hiragana[key]
       progress = "[ #{@score}/#{@max_score} ]"
       print "#{progress.white} #{japanise.light_yellow} ? "
 

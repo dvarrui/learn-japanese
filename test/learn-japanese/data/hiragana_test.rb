@@ -7,6 +7,6 @@ class HiraganaTest < Test::Unit::TestCase
   def test_new
     h = Chars::Hiragana.new
 
-    assert_equal 107, h.data.size
+    assert_equal 107, h.size
   end
 end

@@ -1,5 +1,5 @@
 require "csv"
-#require "yaml"
+# require "yaml"
 
 module Chars
   module Dictionary
@@ -10,10 +10,10 @@ module Chars
 
     def self.words
       filename = File.join(File.dirname(__FILE__), "words.csv")
-      items = CSV.read(filename, headers: true, header_converters: :symbol).map do |row|
+      CSV.read(filename, headers: true, header_converters: :symbol).map do |row|
         h = {}
         row.each_pair { |key, value| h[key] = value&.strip }
-        h[:tags] = h[:tags] ? h[:tags].split(',').map(&:strip) : []
+        h[:tags] = h[:tags] ? h[:tags].split(",").map(&:strip) : []
         h
       end
     end

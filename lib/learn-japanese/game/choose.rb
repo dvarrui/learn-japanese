@@ -22,10 +22,10 @@ module Game
       keys.shuffle!
       good = keys[0].clone
       mistakes = @hiragana.mistakes[good].split(",").shuffle
-      options = ([good] + mistakes + keys).uniq[0,4]
+      options = ([good] + mistakes + keys).uniq[0, 4]
       options.shuffle!
 
-      japanises = options.map { @hiragana.chars[_1] }
+      japanises = options.map { @hiragana[_1] }
       progress = "[ #{@score}/#{@max_score} ]"
       print "#{progress.white} #{japanises.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
 
@@ -35,7 +35,7 @@ module Game
         @score += 1
         return true
       end
-      puts "La respuesta es #{@hiragana.chars[good]}".light_red
+      puts "La respuesta es #{@hiragana[good]}".light_red
       false
     end
   end

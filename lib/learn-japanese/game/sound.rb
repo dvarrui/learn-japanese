@@ -11,10 +11,11 @@ module Game
 
     def to_hiragana(sounds)
       hiragana = @hiragana.sounds_to_hiragana(sounds)
+      sound = sounds.join
+      notfound = {hiragana: hiragana, spanish: "?", sounds: sound}
 
-      none = {"hiragana" => hiragana, "spanish" => "?", "sounds" => "?"}
       words = Chars::Dictionary.words
-      words.select { _1["hiragana"] == hiragana }[0] || none
+      words.select { _1[:sounds] == sound }[0] || notfound
     end
 
     def run

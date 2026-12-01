@@ -27,7 +27,7 @@ class Show
       %w[pa pi pu pe po | pya pyu pyo]
     ]
     lines.each_with_index do |line, index|
-      jap_line = [(index+1).to_s.rjust(3), "  "]
+      jap_line = [(index + 1).to_s.rjust(3), "  "]
       esp_line = ["     "]
       line.each do |es|
         if es == "SP"
@@ -46,7 +46,7 @@ class Show
         esp_line << es
         esp_line << " " * (maxcol - es.length)
       end
-      puts jap_line.join("").light_cyan #.white #light_blue
+      puts jap_line.join("").light_cyan # .white #light_blue
       puts esp_line.join("").light_blue
     end
     puts "\n"
