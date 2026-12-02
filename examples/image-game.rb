@@ -5,7 +5,7 @@ require "ruby2d"
 set title: "LearnJapanese - ImageGame"
 # set background: 'blue'
 
-filepath = File.join(File.dirname(__FILE__), "..", "data", "images", "book.png")
+filepath = File.join(File.dirname(__FILE__), "data", "images", "book.png")
 Image.new(filepath, x: 50, y: 50, z: 5)
 
 Text.new(
