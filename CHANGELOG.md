@@ -1,4 +1,15 @@
 
+## [0.11.1]
+
+- [fix] Remove `ruby2d`gem from dependencies.
+- [chore] Move `image-game` to examples.
+
+## [0.11.0]
+
+- [feat] Complete Hiragana.
+- [feat] Add Hiragana mistakes.
+- [refactor] words data file and add more words.
+
 ## [0.9.3]
 
 - [chore] update ruby and rake versions.
