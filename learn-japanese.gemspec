@@ -19,7 +19,7 @@ Gem::Specification.new do |s|
 
   # s.required_ruby_version = ">= 3.3.10"
   s.add_runtime_dependency "colorize", "~> 1.1"
-  s.add_runtime_dependency "ruby2d", "~> 0.12"
+  # s.add_runtime_dependency "ruby2d", "~> 0.12"
   s.add_runtime_dependency "thor", "~> 1.5"
   s.add_runtime_dependency "unicode-display_width", "~> 3.3"
 
