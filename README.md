@@ -3,7 +3,7 @@
 
 # Learn Japanese
 
-`learn-japanese` helps to learn japanese.
+`learn-japanese` helps to learn japanese: Hiragana.
 
 > The gem will grow... at the same time I'm learning too... I hope.
 

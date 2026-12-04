@@ -1,4 +1,9 @@
 
+## [0.12.0]
+
+- [chore] Output messages translated to english.
+- [chore] Add words to data file.
+
 ## [0.11.1]
 
 - [fix] Remove `ruby2d`gem from dependencies.

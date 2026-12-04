@@ -35,7 +35,7 @@ module Game
         @score += 1
         return true
       end
-      puts "La respuesta es #{@hiragana.chars[good]}".light_red
+      puts "The answer is #{@hiragana.chars[good]}".light_red
       false
     end
   end

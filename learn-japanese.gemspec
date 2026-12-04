@@ -8,8 +8,8 @@ Gem::Specification.new do |s|
   s.email = "dvarrui@proton.me"
 
   s.homepage = LearnJapanese::HOMEPAGE
-  s.summary = "Learn Japanese (UNDER DEVELOPMENT)"
-  s.description = "Learn Japanese (UNDER DEVELOPMENT)"
+  s.summary = "Learn Japanese"
+  s.description = "Learn Japanese: Hiragana"
 
   # s.executables = `git ls-files -- bin/*`.split("\n").map{ |f| File.basename(f) }
   # s.files       = `git ls-files`.split("\n")

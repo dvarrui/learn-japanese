@@ -30,7 +30,7 @@ module Game
         @score += 1
         return true
       end
-      puts "La respuesta es #{key}".light_red
+      puts "The answer is #{key}".light_red
       false
     end
   end
