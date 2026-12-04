@@ -6,11 +6,13 @@ module Game
   class ChooseAnswer
     def initialize(max = 10)
       @hiragana = Chars::Hiragana.new
-      @score = 1
+      @score = 0
       @max_score = max
     end
 
     def run
+      puts "Choose the right answer:"
+
       while @score < @max_score
         guess_japanise_symbol(@hiragana.chars.keys.clone)
       end

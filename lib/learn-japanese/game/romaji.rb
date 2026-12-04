@@ -14,7 +14,8 @@ module Game
     end
 
     def run
-      Show.line
+      puts "Write Romaji word:"
+
       while @score < @max_score
         @words.shuffle!
         guess_romaji(@words.first)
@@ -29,7 +30,7 @@ module Game
       sounds = data[:sounds]
       progress = "[ #{@score}/#{@max_score} ]"
 
-      print "#{progress.white} Write Romaji for #{hiragana.light_yellow}: "
+      print "#{progress.white} #{hiragana.light_yellow}: "
       resp = $stdin.gets.chomp
       exit if resp.empty?
 

@@ -5,11 +5,13 @@ module Game
     def initialize(max = 10)
       @hiragana = Chars::Hiragana.new
 
-      @score = 1
+      @score = 0
       @max_score = max
     end
 
     def run
+      puts "Write the answer:"
+
       keys = @hiragana.chars.keys
       while @score < @max_score
         keys.shuffle!
