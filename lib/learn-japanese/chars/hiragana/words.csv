@@ -6,9 +6,12 @@ ao, あお, azul, color
 aisatsu, あいさつ, salud
 aisatsuwosuru, あいさつをする, saludar, verbo
 asa, あさ, mañana
-banana, ばなな, plátano
+banana, ばなな, plátano, comida
+batta,  ばった, salta montes, animal
+dangomushi, だんごむし, cochinilla de humedad, animal
+denki, でんき, luz
 e, え, pintura
-eki, えき, estación de tren
+eki, えき, estación de tren, lugar
 go, ご, cinco, numero
 gojuu, ごじゅう, cincuenta, numero
 gojuuichi, ごじゅういち, cincuenta y uno, numero
@@ -17,13 +20,14 @@ hachijuu, はちじゅう, ochenta, numero
 hyaku, ひゃく, cien, numero
 happyaku, はっぴゃく, ochocientos, numero
 hassen, はっせん, ocho mil, numero
-ie, いえ, casa
+hanbaagaa, はんばーがー, hamburguesa, comida
+ie, いえ, casa, lugar
 ii, いい, bien
 ichi, いち, uno, numero
 ichiman, いちまん, diez mil, numero
 iie, いいえ, no
 ika, いか, calamar, animal
-ike, いけ, estanque
+ike, いけ, estanque, lugar
 inu, いぬ, perro, animal
 juu, じゅう, diez, numero
 juuichi, じゅういち, once, numero
@@ -37,9 +41,10 @@ juuhachi, じゅうはち, dieciocho, numero
 juukyuu, じゅうきゅう, diecinueve, numero
 juusu, じゅうす, zumo o jugo, comida
 ka, か, mosquito, animal
-kao, かお, cara, cuperpo
+kangaruu, かんがるー, canguro, animal
+kao, かお, cara, cuerpo
 kaitemiyou, かいてみよう, intentar escribir, verbo
-kasa, かさ, paraguas
+kasa, かさ, paraguas, objeto
 ki, き, árbol
 kikai, きかい, máquina oportunidad
 kiku, きく, escuchar, verbo
@@ -61,7 +66,10 @@ nijuugo, にじゅうご, veinticinco, numero
 ohayou, おはよう, Buenos días (casual)
 okane, おかね, dinero
 omusubi, おむすび, bola de arroz, comida
+panda, ぱんだ, oso panda, animal
 pi-man, ぴーまん, pimiento verde, comida
+pettobotoru, ぺつとぼとる, botella de plástico, objeto
+pengin,  ぺんぎん, pingüino, animal
 roku, ろく, seis, numero
 rokujuu, ろくじゅう, sesenta, numero
 roppyaku, ろっぴゃく, seiscientos, numero
@@ -76,6 +84,7 @@ suika, すいか, sandía
 suki, すき, gustar, verbo
 sukijanai, すきじゃない, no me gusta, verbo
 soko, そこ, ahí ese lugar
+televisor, てれび, televisor, objeto
 ue, うえ, arriba
 ushi, うし, vaca toro o buey
 umi, うみ, mar

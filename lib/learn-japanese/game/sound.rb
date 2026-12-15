@@ -19,10 +19,7 @@ module Game
     end
 
     def run
-      Show.line
-      puts "SOUNDS TO HIRAGANA".light_cyan
       puts "Example: a i => あい （amor - ái）".white
-      Show.line
 
       loop do
         print "\nWrite sounds ? ".light_yellow
