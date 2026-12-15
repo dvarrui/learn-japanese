@@ -5,8 +5,7 @@ require_relative "../chars/dictionary"
 
 module Game
   class JapanesseRomaji
-    def initialize(level = 1, max = 10)
-      @level = level
+    def initialize(max = 10)
       @score = 1
       @max_score = max
 

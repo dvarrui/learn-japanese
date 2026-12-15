@@ -35,9 +35,15 @@ class CLI < Thor
   end
 
   map ["r", "-r", "--romanji"] => "romaji"
-  desc "romaji", "You have to Write Romaji for every Hiragana word"
+  desc "romaji", "Write Romaji for every word"
+  option :lang,
+         type: :string,
+         default: "hiragana",
+         aliases: "-l",
+         desc: "Language: hiragana or spanish"
   def romaji
-    LearnJapanese.romaji
+    lang = options[:lang].to_s.downcase
+    LearnJapanese.romaji(lang)
   end
 end
 

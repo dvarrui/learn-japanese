@@ -1,6 +1,7 @@
 
 ## [0.13.0]
 
+- [feat] Romaji game: guess hiragana or spanish word.
 - [chore] Add words to data file (Numbers).
 - [chore] Adjust mistakes.
 

@@ -4,6 +4,7 @@ require_relative "learn-japanese/game/choose"
 require_relative "learn-japanese/game/short"
 require_relative "learn-japanese/game/sound"
 require_relative "learn-japanese/game/japanesse_romaji"
+require_relative "learn-japanese/game/spanish_romaji"
 
 module LearnJapanese
   def self.show_version
@@ -23,15 +24,22 @@ module LearnJapanese
     Chars::Hiragana.new.show
   end
 
-  def self.romaji
-    Game::JapanesseRomaji.new.run
-  end
-
   def self.short
     Game::ShortAnswer.new.run
   end
 
   def self.sound
     Game::Sound.new.run
+  end
+
+  def self.romaji(lang)
+    case lang
+    when "hiragana"
+      Game::JapanesseRomaji.new.run
+    when "spanish"
+      Game::SpanishRomaji.new.run
+    else
+      puts "Unkown language!"
+    end
   end
 end
