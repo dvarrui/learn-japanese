@@ -4,7 +4,7 @@ require_relative "../show"
 require_relative "../chars/dictionary"
 
 module Game
-  class Romaji
+  class JapanesseRomaji
     def initialize(level = 1, max = 10)
       @level = level
       @score = 1
