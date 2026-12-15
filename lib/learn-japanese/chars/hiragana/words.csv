@@ -9,10 +9,17 @@ asa, あさ, mañana
 e, え, pintura
 eki, えき, estación de tren
 go, ご, cinco, numero
+gojuu, ごじゅう, cincuenta, numero
+gojuuichi, ごじゅういち, cincuenta y uno, numero
 hachi, はち, ocho, numero
+hachijuu, はちじゅう, ochenta, numero
+hyaku, ひゃく, cien, numero
+happyaku, はっぴゃく, ochocientos, numero
+hassen, はっせん, ocho mil, numero
 ie, いえ, casa
 ii, いい, bien
 ichi, いち, uno, numero
+ichiman, いちまん, diez mil, numero
 iie, いいえ, no
 ika, いか, calamar, animal
 ike, いけ, estanque
@@ -37,15 +44,30 @@ kiku, きく, escuchar, verbo
 koe, こえ, voz
 konnichiwa, こんにちは, hola
 kyuu, きゅう, nueve, numero
+kyuujuu, きゅうじゅう, noventa, numero
 mizu, みず, agua
 namae, なまえ, nombre
 nana, なな, siete, numero
+nanajuu, ななじゅう, setenta, numero
 ni, に, dos, numero
+nijuu, にじゅう, veinte, numero
+nijuuichi, にじゅういち, veintiuno, numero
+nijuuni, にじゅうに, veintidos, numero
+nijuusan, にじゅうさん, veintitres, numero
+nijuuyon, にじゅうよん, veinticuatro, numero
+nijuugo, にじゅうご, veinticinco, numero
 ohayou, おはよう, Buenos días (casual)
 okane, おかね, dinero
 roku, ろく, seis, numero
+rokujuu, ろくじゅう, sesenta, numero
+roppyaku, ろっぴゃく, seiscientos, numero
 sake, さけ, licor
 san, さん, tres, numero
+sanjuu, さんじゅう, treinta, numero
+sanjuuichi, さんじゅういち, treinta y uno, numero
+sanbyaku, さんびゃく, trescientos, numero
+sanzen, さんぜん, tres mil, numero
+sen, せん. mil, numero
 suika, すいか, sandía
 suki, すき, gustar, verbo
 sukijanai, すきじゃない, no me gusta, verbo
@@ -54,4 +76,6 @@ ue, うえ, arriba
 ushi, うし, vaca toro o buey
 umi, うみ, mar
 yon, よん, cuatro, numero
+yonjuu, よんじゅう, cuarenta, numero
+yonjuuichi, よんじゅういち, cuarenta y uno, numero
 yondemiyou, よんでみよう, intentar leer

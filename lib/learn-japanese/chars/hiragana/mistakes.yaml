@@ -38,17 +38,17 @@ nyu: nya,nyo # にゅ
 nyo: nya,nyu # にょ
 ma: mi,mo,ho,bo # ま
 mi: ma,mo,ho,bo # み
-mu: su,zu # む
+mu: su,zu,mo # む
 me: nu,ne,no # め
-mo: ma,mi,ho,bo # も
+mo: ma,mi,ho,bo,mu # も
 mya: myu,myo # みゃ
 myu: mya,myo # みゅ
 myo: mya,myu #みょ
 ha: pa,ba,na,ho # は
-hi: bi,pi # ひ
+hi: bi,pi,shi # ひ
 fu: pu,bu # ふ
 he: pe,be # へ
-ho: ma,mi,mo,bo #ほ
+ho: ma,mi,mo,bo,ha #ほ
 hya: pya,bya,hyu,hyo # ひゃ
 hyu: pyu,byu,hya,hyo # ひゅ
 hyo: pyo,byo,hya,hyu # ひょ

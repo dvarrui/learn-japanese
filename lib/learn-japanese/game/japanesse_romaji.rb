@@ -4,9 +4,8 @@ require_relative "../show"
 require_relative "../chars/dictionary"
 
 module Game
-  class Romaji
-    def initialize(level = 1, max = 10)
-      @level = level
+  class JapanesseRomaji
+    def initialize(max = 10)
       @score = 1
       @max_score = max
 
@@ -34,7 +33,6 @@ module Game
       resp = $stdin.gets.chomp
       exit if resp.empty?
 
-      # good = Chars::Hiragana.new.hiraganas_to_sound(hiragana.chars)
       tabs = " " * 9
       if resp == sounds
         @score += 1

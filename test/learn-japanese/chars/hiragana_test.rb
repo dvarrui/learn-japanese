@@ -6,7 +6,7 @@ require_relative "../../../lib/learn-japanese/chars/hiragana"
 class HiraganaTest < Test::Unit::TestCase
   def test_new
     h = Chars::Hiragana.new
-    list = h.chars
+    list = h.data
 
     assert_equal 107, list.size
   end
