@@ -1,4 +1,8 @@
 
+## [0.13.0]
+
+- [chore] Add words to data file (Numbers).
+
 ## [0.12.0]
 
 - [chore] Output messages translated to english.
