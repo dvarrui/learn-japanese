@@ -34,7 +34,6 @@ module Game
       resp = $stdin.gets.chomp
       exit if resp.empty?
 
-      # good = Chars::Hiragana.new.hiraganas_to_sound(hiragana.chars)
       tabs = " " * 9
       if resp == sounds
         @score += 1

@@ -14,7 +14,7 @@ module Game
       puts "Choose the right answer:"
 
       while @score < @max_score
-        guess_japanise_symbol(@hiragana.chars.keys.clone)
+        guess_japanise_symbol(@hiragana.data.keys.clone)
       end
     end
 
@@ -27,7 +27,7 @@ module Game
       options = ([good] + mistakes + keys).uniq[0, 4]
       options.shuffle!
 
-      japanises = options.map { @hiragana.chars[_1] }
+      japanises = options.map { @hiragana.data[_1] }
       progress = "[ #{@score}/#{@max_score} ]"
       print "#{progress.white} #{japanises.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
 
@@ -37,7 +37,7 @@ module Game
         @score += 1
         return true
       end
-      puts "The answer is #{@hiragana.chars[good]}".light_red
+      puts "The answer is #{@hiragana.data[good]}".light_red
       false
     end
   end
