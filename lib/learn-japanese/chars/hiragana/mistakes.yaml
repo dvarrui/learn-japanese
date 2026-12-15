@@ -31,8 +31,8 @@ cho: cha,chu,kyo,gyo,djo # ちょ
 na: ta # な
 ni: i,ko,go # に
 nu: ne,no,me # ぬ
-ne: nu,no,me # ね
-'no': nu,ne,me # の
+ne: nu,no,me,wa,re # ね
+'no': nu,ne,me,ne,re # の
 nya: nyu,nyo #にゃ
 nyu: nya,nyo # にゅ
 nyo: nya,nyu # にょ
@@ -58,12 +58,12 @@ yo: ya,yu # よ
 ra: ki,sa,chi,za # ら
 ri: no,wa # り
 ru: so,ro,zo # る
-re: ne # れ
+re: ne, wa # れ
 ro: so,ru,zo # ろ
 rya: ryu,ryo # りゃ
 ryu: rya,ryo # りゅ
 ryo: rya,ryu # りょ
-wa: ri # わ
+wa: ri, ne, re # わ
 wo: ta,ga # を
 n: e # ん
 ga: ka #が
