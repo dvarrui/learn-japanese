@@ -65,6 +65,7 @@ La respuesta es dja
 ```
 $ learn-japanese romaji
 
+Write Romaji word:
 [ 1/10 ] Write Romaji for おはよう: ohayou
          Buenos días (casual) (ohayou)
 [ 2/10 ] Write Romaji for え: e
@@ -73,9 +74,18 @@ $ learn-japanese romaji
          hola (konnichiwa)
 [ 3/10 ] Write Romaji for おかね: okane
          dinero (okane)
-[ 4/10 ] Write Romaji for あか: aka
-         rojo (aka)
-[ 5/10 ] Write Romaji for おかね: 
+```
+
+```
+$ learn-japanese romaji --lang spanish
+
+Write Romaji word:
+[ 1/10 ] veintidos: nijuuni
+         にじゅうに
+[ 2/10 ] tres mil: sanzen
+         さんぜん
+[ 3/10 ] pintura: e 
+         え
 ```
 
 ## Sounds
