@@ -8,10 +8,10 @@ module Chars
     attr_reader :data, :mistakes
 
     def initialize
-      filename = File.join(File.dirname(__FILE__), "hiragana", "chars.yaml")
+      filename = File.join(File.dirname(__FILE__), "files", "hiragana.yaml")
       @data = YAML.load_file(filename)
 
-      filename = File.join(File.dirname(__FILE__), "hiragana", "mistakes.yaml")
+      filename = File.join(File.dirname(__FILE__), "files", "mistakes.yaml")
       @mistakes = YAML.load_file(filename)
     end
 
