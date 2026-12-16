@@ -20,7 +20,7 @@ module Chars
     end
 
     def sounds_to_hiragana(sounds)
-      hiragana_array = sounds.map { @data[_1] || "*" }
+      hiragana_array = sounds.map { @data[it] || "*" }
       hiragana_array.join("")
     end
 

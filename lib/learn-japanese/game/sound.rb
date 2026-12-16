@@ -15,7 +15,7 @@ module Game
       notfound = {sounds: sound, hiragana: hiragana, spanish: "?"}
 
       words = Chars::Dictionary.words
-      words.select { _1[:sounds] == sound }[0] || notfound
+      words.select { it[:sounds] == sound }[0] || notfound
     end
 
     def run

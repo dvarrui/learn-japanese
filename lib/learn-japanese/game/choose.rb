@@ -27,7 +27,7 @@ module Game
       options = ([good] + mistakes + keys).uniq[0, 4]
       options.shuffle!
 
-      japanises = options.map { @hiragana.data[_1] }
+      japanises = options.map { @hiragana.data[it] }
       progress = "[ #{@score}/#{@max_score} ]"
       print "#{progress.white} #{japanises.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
 
