@@ -1,4 +1,8 @@
 
+## [0.14.0]
+
+- [chore] Add words.
+
 ## [0.13.0]
 
 - [feat] Romaji game: guess hiragana or spanish word.
