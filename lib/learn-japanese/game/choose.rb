@@ -11,20 +11,24 @@ module Game
     end
 
     def run
-      puts "Choose the right answer:"
+      puts "Choose the right position:"
+      keys = @hiragana.data.keys.clone
 
       while @score < @max_score
-        guess_japanise_symbol(@hiragana.data.keys.clone)
+        keys.shuffle!
+        guess_japanise_symbol(keys)
       end
     end
 
     private
 
     def guess_japanise_symbol(keys)
-      keys.shuffle!
       good = keys[0].clone
       mistakes = @hiragana.mistakes[good].split(",").shuffle
       options = ([good] + mistakes + keys).uniq[0, 4]
+      if options.size != 4
+        raise "TOFIX: 4 options are required"
+      end
       options.shuffle!
 
       japanises = options.map { @hiragana.data[it] }
