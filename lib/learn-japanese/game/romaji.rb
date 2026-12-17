@@ -4,8 +4,9 @@ require_relative "../show"
 require_relative "../chars/dictionary"
 
 module Game
-  class JapanesseRomaji
-    def initialize(max = 10)
+  class Romaji
+    def initialize(mode, max = 10)
+      @mode = mode
       @score = 1
       @max_score = max
 
@@ -27,19 +28,27 @@ module Game
       hiragana = data[:hiragana]
       spanish = data[:spanish]
       sounds = data[:sounds]
+      if @mode == "spanish"
+        question_word = spanish
+        result_word = hiragana
+      else
+        question_word = hiragana
+        result_word = spanish
+      end
+
       progress = "[ #{@score}/#{@max_score} ]"
 
-      print "#{progress.white} #{hiragana.light_yellow}: "
+      print "#{progress.white} #{question_word.light_yellow}: "
       resp = $stdin.gets.chomp
       exit if resp.empty?
 
       tabs = " " * 9
       if resp == sounds
         @score += 1
-        puts "#{tabs}#{spanish.white}"
+        puts "#{tabs}#{result_word.white}"
         return true
       end
-      puts "#{tabs}#{spanish} (#{sounds})".light_red
+      puts "#{tabs}#{result_word} (#{sounds})".light_red
       false
     end
   end
