@@ -31,9 +31,15 @@ module Game
       end
       options.shuffle!
 
-      japanises = options.map { @hiragana.data[it] }
+      hiraganas = options.map do
+        symbol = @hiragana.data[it]
+        if symbol.nil?
+          warn "[WARN] Unkown symbol for <#{it}>!"
+        end
+        symbol
+      end
       progress = "[ #{@score}/#{@max_score} ]"
-      print "#{progress.white} #{japanises.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
+      print "#{progress.white} #{hiraganas.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
 
       index = $stdin.gets.to_i
       exit if index.zero?

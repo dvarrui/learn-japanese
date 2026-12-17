@@ -26,7 +26,7 @@ tsu: u,e,dzu # つ
 te: de,to # て
 to: de,te # と
 cha: chu,cho,kya,gya,dja # ちゃ
-chu: cha,cho,kyu,guy,dju # ちゅ
+chu: cha,cho,kyu,gyu,dju # ちゅ
 cho: cha,chu,kyo,gyo,djo # ちょ
 na: ta # な
 ni: i,ko,go # に
@@ -54,7 +54,7 @@ hyu: pyu,byu,hya,hyo # ひゅ
 hyo: pyo,byo,hya,hyu # ひょ
 ya: yu,yo # や
 yu: ya,yo # ゆ
-yo: ya,yu # よ
+yo: ya,yu,ha,ma # よ
 ra: ki,sa,chi,za # ら
 ri: no,wa # り
 ru: so,ro,zo # る
