@@ -8,3 +8,4 @@
 * add time. game duration.
 * show example word for every symbol
 * show 4 words and guess the right answer
+* show the error (mark the error position)
