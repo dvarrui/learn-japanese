@@ -35,9 +35,9 @@ module Game
         question_list = hiragana_list
         result_list = spanish_list
       end
-      options = result_list[0,4]
+      options = result_list[0, 4]
       options.shuffle!
-      options.insert(0,"*")
+      options.insert(0, "*")
       good = options.find_index(result_list[0])
 
       progress = "[ #{@score}/#{@max_score} ]"
