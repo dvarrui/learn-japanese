@@ -17,13 +17,14 @@
 * Open a terminal and run `learn-japanese` command to show available functions.
 
 ```
-$ learn-japanese 
+$ ./learn-japanese                   
 
 Commands:
   learn-japanese choose          # Choose the right answer
   learn-japanese help [COMMAND]  # Describe available commands or one specific command
   learn-japanese hiragana        # Show the hiragana syllabary
-  learn-japanese romaji          # You have to Write Romaji for every Hiragana word
+  learn-japanese meaning         # Choose the right meaning
+  learn-japanese romaji          # Write Romaji for every word
   learn-japanese short           # Write right answer
   learn-japanese sound           # Util: Write sounds and show Hiragana
   learn-japanese tree            # Print a tree of all available commands
@@ -35,14 +36,14 @@ Commands:
 ## Choose
 
 ```
-$ learn-japanese choose
+$ ./learn-japanese choose
 
-[ 1/10 ] ご, や, きゃ, す su? (1,2,3,4) 4
-[ 2/10 ] にゃ, れ, ぱ, ぐ re? (1,2,3,4) 2
-[ 3/10 ] だ, にゃ, ふ, ひゅ hyu? (1,2,3,4) 4
-[ 4/10 ] め, じ, れ, ち me? (1,2,3,4) 3
-La respuesta es め
-[ 4/10 ] く, みゅ, りゅ, りょ myu? (1,2,3,4) 
+Choose the right position:
+[ 0/10 ] え, しゅ, う, ん e? (1,2,3,4) 1
+[ 1/10 ] せ, げ, け, ぜ ke? (1,2,3,4) 3
+[ 2/10 ] ち, さ, ら, ざ ra? (1,2,3,4) 4
+The answer is ら
+[ 2/10 ] じょ, しゅ, じゃ, じゅ ju? (1,2,3,4) 
 ```
 
 ## Short
@@ -50,14 +51,12 @@ La respuesta es め
 ```
 $ learn-japanese short 
 
-[ 1/10 ] ぱ ? ha
-La respuesta es pa
-[ 1/10 ] ぴ ? gi
-La respuesta es pi
-[ 1/10 ] た ? ta
-[ 2/10 ] ぢゃ ? sha
-La respuesta es dja
-[ 2/10 ] ぷ ? 
+Write Romaji symbol:
+[ 0/10 ] う ? u
+[ 1/10 ] ぺ ? pe
+[ 2/10 ] ぢ ? da
+The answer is dji
+[ 2/10 ] みゃ ? 
 ```
 
 ## Romaji
@@ -66,47 +65,84 @@ La respuesta es dja
 $ learn-japanese romaji
 
 Write Romaji word:
-[ 1/10 ] Write Romaji for おはよう: ohayou
-         Buenos días (casual) (ohayou)
-[ 2/10 ] Write Romaji for え: e
-         pintura (e)
-[ 3/10 ] Write Romaji for こんにちは: konnichiwa
-         hola (konnichiwa)
-[ 3/10 ] Write Romaji for おかね: okane
-         dinero (okane)
+[ 1/10 ] じゅうご: juugo
+         quince
+[ 2/10 ] じゅうきゅう: juukyuu
+         diecinueve
+[ 3/10 ] すいか: sui
+         sandía (suika)
+[ 3/10 ] かさ: 
 ```
 
 ```
-$ learn-japanese romaji --lang spanish
+$ learn-japanese romaji -l spanish
 
 Write Romaji word:
-[ 1/10 ] veintidos: nijuuni
-         にじゅうに
-[ 2/10 ] tres mil: sanzen
-         さんぜん
-[ 3/10 ] pintura: e 
-         え
+[ 1/10 ] nombre: namae
+         なまえ
+[ 2/10 ] catorce: juuyon
+         じゅうよん
+[ 3/10 ] voz: koa
+         こえ (koe)
+[ 3/10 ] siete: 
+```
+
+## Meaning
+
+```
+$ learn-japanese meaning
+
+Choose the right meaning:
+         1. setenta
+         2. cuarenta
+         3. botella de plástico
+         4. intentar leer
+[ 1/10 ] よんじゅう: 2
+         よんじゅう yonjuu (cuarenta)
+Choose the right meaning:
+         1. veintidos
+         2. ochocientos
+         3. voz
+         4. plátano
+[ 2/10 ] こえ: 
+```
+
+```
+$ learn-japanese meaning -l spanish
+
+Choose the right meaning:
+         1. さんじゅういち
+         2. はっぴゃく
+         3. きく
+         4. いちまん
+[ 1/10 ] ochocientos: 2
+         ochocientos happyaku (はっぴゃく)
+Choose the right meaning:
+         1. じゅうなな
+         2. みんな
+         3. いか
+         4. ごじゅう
+[ 2/10 ] cincuenta: 
 ```
 
 ## Sounds
 
 ```
-$ learn-japanese sound 
+$ ./learn-japanese sound 
 
-====================
-SOUNDS TO HIRAGANA
 Example: a i => あい （amor - ái）
-====================
 
-Write sounds ? a a ro n
-Hiragana    => ああろん
+Write sounds ? da bi to
+Hiragana    => だびと
 Spanish     => ?
-Pronounce   => ?
+Pronounce   => dabito
 
-Write sounds ? a ka
-Hiragana    => あか
-Spanish     => rojo
-Pronounce   => aka
+Write sounds ? konnichiwa
+Hiragana    => こんにちは
+Spanish     => hola
+Pronounce   => konnichiwa
+
+Write sounds ? 
 ```
 
 # ANEXO
