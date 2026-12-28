@@ -13,7 +13,6 @@ module Game
     def run
       puts "Choose the right position:"
       keys = @hiragana.data.keys.clone
-
       while @score < @max_score
         keys.shuffle!
         guess_japanise_symbol(keys)
