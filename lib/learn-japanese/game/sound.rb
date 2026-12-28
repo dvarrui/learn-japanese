@@ -15,14 +15,11 @@ module Game
       notfound = {sounds: sound, hiragana: hiragana, spanish: "?"}
 
       words = Chars::Dictionary.words
-      words.select { _1[:sounds] == sound }[0] || notfound
+      words.select { it[:sounds] == sound }[0] || notfound
     end
 
     def run
-      Show.line
-      puts "SOUNDS TO HIRAGANA".light_cyan
       puts "Example: a i => あい （amor - ái）".white
-      Show.line
 
       loop do
         print "\nWrite sounds ? ".light_yellow

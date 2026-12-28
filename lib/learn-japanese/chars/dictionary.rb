@@ -3,7 +3,7 @@ require "csv"
 module Chars
   module Dictionary
     def self.words
-      filename = File.join(File.dirname(__FILE__), "hiragana", "words.csv")
+      filename = File.join(File.dirname(__FILE__), "files", "words.csv")
       CSV.read(filename, headers: true, header_converters: :symbol).map do |row|
         h = {}
         row.each_pair { |key, value| h[key] = value&.strip }

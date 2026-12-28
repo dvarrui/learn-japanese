@@ -10,7 +10,7 @@ module Game
     end
 
     def run
-      puts "Write the answer:"
+      puts "Write Romaji symbol:"
 
       keys = @hiragana.data.keys
       while @score < @max_score

@@ -1,10 +1,10 @@
 require_relative "learn-japanese/version"
 require_relative "learn-japanese/chars/hiragana"
 require_relative "learn-japanese/game/choose"
+require_relative "learn-japanese/game/meaning"
+require_relative "learn-japanese/game/romaji"
 require_relative "learn-japanese/game/short"
 require_relative "learn-japanese/game/sound"
-require_relative "learn-japanese/game/japanesse_romaji"
-require_relative "learn-japanese/game/spanish_romaji"
 
 module LearnJapanese
   def self.show_version
@@ -24,6 +24,10 @@ module LearnJapanese
     Chars::Hiragana.new.show
   end
 
+  def self.meaning(lang)
+    Game::Meaning.new(lang).run
+  end
+
   def self.short
     Game::ShortAnswer.new.run
   end
@@ -33,13 +37,6 @@ module LearnJapanese
   end
 
   def self.romaji(lang)
-    case lang
-    when "hiragana"
-      Game::JapanesseRomaji.new.run
-    when "spanish"
-      Game::SpanishRomaji.new.run
-    else
-      puts "Unkown language!"
-    end
+    Game::Romaji.new(lang).run
   end
 end

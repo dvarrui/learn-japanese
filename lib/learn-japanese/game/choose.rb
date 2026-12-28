@@ -11,25 +11,34 @@ module Game
     end
 
     def run
-      puts "Choose the right answer:"
-
+      puts "Choose the right position:"
+      keys = @hiragana.data.keys.clone
       while @score < @max_score
-        guess_japanise_symbol(@hiragana.data.keys.clone)
+        keys.shuffle!
+        guess_japanise_symbol(keys)
       end
     end
 
     private
 
     def guess_japanise_symbol(keys)
-      keys.shuffle!
       good = keys[0].clone
       mistakes = @hiragana.mistakes[good].split(",").shuffle
       options = ([good] + mistakes + keys).uniq[0, 4]
+      if options.size != 4
+        raise "TOFIX: 4 options are required"
+      end
       options.shuffle!
 
-      japanises = options.map { @hiragana.data[_1] }
+      hiraganas = options.map do
+        symbol = @hiragana.data[it]
+        if symbol.nil?
+          warn "[WARN] Unkown symbol for <#{it}>!"
+        end
+        symbol
+      end
       progress = "[ #{@score}/#{@max_score} ]"
-      print "#{progress.white} #{japanises.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
+      print "#{progress.white} #{hiraganas.join(", ")} #{good.to_s.light_yellow}? (1,2,3,4) "
 
       index = $stdin.gets.to_i
       exit if index.zero?

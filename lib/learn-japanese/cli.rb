@@ -34,6 +34,18 @@ class CLI < Thor
     LearnJapanese.sound
   end
 
+  map ["m", "-m", "--meaning"] => "meaning"
+  desc "meaning", "Choose the right meaning"
+  option :lang,
+    type: :string,
+    default: "hiragana",
+    aliases: "-l",
+    desc: "Language: hiragana or spanish"
+  def meaning
+    lang = options[:lang].to_s.downcase
+    LearnJapanese.meaning(lang)
+  end
+
   map ["r", "-r", "--romanji"] => "romaji"
   desc "romaji", "Write Romaji for every word"
   option :lang,
