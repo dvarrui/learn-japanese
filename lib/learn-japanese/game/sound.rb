@@ -1,12 +1,12 @@
 require "colorize"
 require_relative "../show"
-require_relative "../data/dictionary"
-require_relative "../data/hiragana"
+require_relative "../lang/dictionary"
+require_relative "../lang/hiragana"
 
 module Game
   class Sound
     def initialize
-      @hiragana = Data::Hiragana.new
+      @hiragana = Lang::Hiragana.new
     end
 
     def to_hiragana(sounds)
@@ -14,7 +14,7 @@ module Game
       sound = sounds.join
       notfound = {sounds: sound, hiragana: hiragana, spanish: "?"}
 
-      words = Data::Dictionary.words
+      words = Lang::Dictionary.words
       words.select { it[:sounds] == sound }[0] || notfound
     end
 

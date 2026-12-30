@@ -1,9 +1,9 @@
-require_relative "../data/hiragana"
+require_relative "../lang/hiragana"
 
 module Game
   class ShortAnswer
     def initialize(max = 10)
-      @hiragana = Data::Hiragana.new
+      @hiragana = Lang::Hiragana.new
 
       @score = 0
       @max_score = max

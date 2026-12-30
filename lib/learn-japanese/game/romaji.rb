@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 
 require_relative "../show"
-require_relative "../data/dictionary"
+require_relative "../lang/dictionary"
 
 module Game
   class Romaji
@@ -10,7 +10,7 @@ module Game
       @score = 1
       @max_score = max
 
-      @words = Data::Dictionary.words
+      @words = Lang::Dictionary.words
     end
 
     def run
