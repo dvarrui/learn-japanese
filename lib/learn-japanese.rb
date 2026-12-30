@@ -1,5 +1,6 @@
 require_relative "learn-japanese/version"
 require_relative "learn-japanese/lang/hiragana"
+require_relative "learn-japanese/lang/katakana"
 require_relative "learn-japanese/game/choose"
 require_relative "learn-japanese/game/meaning"
 require_relative "learn-japanese/game/romaji"
@@ -22,6 +23,10 @@ module LearnJapanese
 
   def self.hiragana
     Lang::Hiragana.new.show
+  end
+
+  def self.katakana
+    Lang::Katakana.new.show
   end
 
   def self.meaning(lang)

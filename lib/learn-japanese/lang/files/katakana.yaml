@@ -1,0 +1,109 @@
+---
+a: ア #\u{30A2}
+i: イ #\u{30A4}
+u: ウ #\u{30A6}
+e: エ #\u{30A8}
+o: オ #\u{30AA}
+ka: カ #\u{30AB}
+ki: キ #\u{30AD}
+ku: ク #\u{30AF}
+ke: ケ #\u{30B1}
+ko: コ #\u{30B3}
+kya: キャ
+kyu: キュ
+kyo: キョ
+sa: サ #\u{30B5}
+shi: シ #\u{30B7}
+su: ス #\u{30B9}
+se: セ #\u{30BB}
+so: ソ #\u{30BD}
+sha: シャ
+shu: シュ
+sho: ショ
+ta: タ #\u{30BF}
+chi: チ #\u{30C1}
+tsu: ツ #\u{30C4}
+te: テ #\u{30C6}
+to: ト #\u{30C8}
+cha: チャ
+chu: チュ
+cho: チョ
+na: な #"\u{306A}"
+ni: に #"\u{306B#}"
+nu: ぬ #"\u{306C}"
+ne: ね #"\u{306D}"
+'no': の #"\u{306E}"
+nya: にゃ
+nyu: にゅ
+nyo: にょ
+ha: は #"\u{306F}"
+hi: ひ #"\u{3072}"
+fu: ふ #"\u{3075}"
+he: へ #"\u{3078}"
+ho: ほ #"\u{307B}"
+hya: ひゃ
+hyu: ひゅ
+hyo: ひょ
+ma: ま #"\u{307E}"
+mi: み # (U+307F)
+mu: む # (U+3080)
+me: め # (U+3081)
+mo: も # (U+3082)
+mya: みゃ
+myu: みゅ
+myo: みょ
+ya: や # (U+3084)
+yu: ゆ # (U+3086)
+yo: よ # (U+3088)
+ra: ら # (U+3089)
+ri: り # (U+308A)
+ru: る # (U+308B)
+re: れ # (U+308C)
+ro: ろ # (U+308D)
+rya: りゃ
+ryu: りゅ
+ryo: りょ
+wa: わ # U+308F
+wo: を # U+3092
+n: ん # U+3093
+gya: ぎゃ
+ga: が # 304C
+gi: ぎ
+gu: ぐ
+ge: げ
+go: ご
+gya: ぎゃ
+gyu: ぎゅ
+gyo: ぎょ
+za: ざ
+ji: じ
+zu: ず
+ze: ぜ
+zo: ぞ
+ja: じゃ
+ju: じゅ
+jo: じょ
+da: だ
+dji: ぢ
+dzu: づ
+de: で
+do: ど
+dja: ぢゃ
+dju: ぢゅ
+djo: ぢょ
+ba: ば
+bi: び
+bu: ぶ
+be: べ
+bo: ぼ
+bya: びゃ
+byu: びゅ
+byo: びょ
+pa: ぱ
+pi: ぴ
+pu: ぷ
+pe: ぺ
+po: ぽ
+pya: ぴゃ
+pyu: ぴゅ
+pyo: ぴょ

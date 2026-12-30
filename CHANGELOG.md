@@ -1,4 +1,8 @@
 
+## [0.15.0]
+
+- [feat] Add Katakana symbols.
+
 ## [0.14.0]
 
 - [feat] New game "Meaning".

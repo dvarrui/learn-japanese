@@ -17,9 +17,15 @@ class CLI < Thor
   end
 
   map ["hi", "-hi", "--hiragana"] => "hiragana"
-  desc "hiragana", "Show the hiragana syllabary"
+  desc "hiragana", "Show the Hiragana syllabary"
   def hiragana
     LearnJapanese.hiragana
+  end
+
+  map ["ka", "-ka", "--katakana"] => "katakana"
+  desc "katakana", "Show the Katakana syllabary"
+  def katakana
+    LearnJapanese.katakana
   end
 
   map ["s", "-s", "--short"] => "short"
