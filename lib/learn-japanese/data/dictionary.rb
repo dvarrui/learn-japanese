@@ -1,6 +1,6 @@
 require "csv"
 
-module Chars
+module Data
   module Dictionary
     def self.words
       filename = File.join(File.dirname(__FILE__), "files", "words.csv")

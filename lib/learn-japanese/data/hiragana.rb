@@ -2,7 +2,7 @@ require "yaml"
 require "colorize"
 require_relative "../show"
 
-module Chars
+module Data
   class Hiragana
     # Silabario japonés
     attr_reader :data, :mistakes
