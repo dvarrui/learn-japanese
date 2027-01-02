@@ -28,7 +28,7 @@ module Game
       hiragana_list = data.map { it[:hiragana] }
       spanish_list = data.map { it[:spanish] }
       sounds_list = data.map { it[:sounds] }
-      if @mode == "spanish"
+      if "spanish".include? @mode
         question_list = spanish_list
         result_list = hiragana_list
       else

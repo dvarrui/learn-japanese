@@ -28,7 +28,7 @@ module Game
       hiragana = data[:hiragana]
       spanish = data[:spanish]
       sounds = data[:sounds]
-      if @mode == "spanish"
+      if "spanish".include? @mode
         question_word = spanish
         result_word = hiragana
       else
