@@ -9,8 +9,17 @@ module Game
       @hiragana = Lang::Hiragana.new
     end
 
-    def to_hiragana(sounds)
-      hiragana = @hiragana.sounds_to_hiragana(sounds)
+    # def to_hiragana(sounds)
+    #   hiragana = @hiragana.romaji_to_japanese(sounds)
+    #   sound = sounds.join
+    #   notfound = {sounds: sound, hiragana: hiragana, spanish: "?"}
+
+    #   words = Lang::Dictionary.words
+    #   words.select { it[:sounds] == sound }[0] || notfound
+    # end
+
+    def to_japanese(sounds)
+      hiragana = @hiragana.romaji_to_japanese(sounds)
       sound = sounds.join
       notfound = {sounds: sound, hiragana: hiragana, spanish: "?"}
 
@@ -26,12 +35,12 @@ module Game
         sounds = $stdin.gets.chomp.split
         return if sounds.empty?
 
-        word = to_hiragana(sounds)
-        print "Hiragana    => ".white
+        word = to_japanese(sounds)
+        print "Japanese    => ".white
         puts word[:hiragana]
         print "Spanish     => ".white
         puts word[:spanish]
-        print "Pronounce   => ".white
+        print "Romaji      => ".white
         puts word[:sounds]
       end
     end

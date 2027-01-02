@@ -1,5 +1,5 @@
 require "yaml"
-require "colorize"
+# require "colorize"
 require_relative "../show"
 
 module Lang

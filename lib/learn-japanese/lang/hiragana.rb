@@ -1,5 +1,5 @@
 require "yaml"
-require "colorize"
+# require "colorize"
 require_relative "../show"
 
 module Lang
@@ -19,16 +19,16 @@ module Lang
       @data.keys
     end
 
-    def sounds_to_hiragana(sounds)
-      hiragana_array = sounds.map { @data[it] || "*" }
-      hiragana_array.join("")
+    def romaji_to_japanese(sounds)
+      japanese_array = sounds.map { @data[it] || "*" }
+      japanese_array.join("")
     end
 
-    def hiraganas_to_sound(hiraganas_input)
-      sounds_array = hiraganas_input.map do |hiragana_input|
+    def japanese_to_romaji(input)
+      sounds_array = input.map do |item|
         sound = "*"
         @data.each_pair do |key, value|
-          sound = key if value == hiragana_input
+          sound = key if value == item
         end
         sound
       end
